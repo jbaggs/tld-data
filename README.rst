@@ -16,7 +16,7 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-11-26 to 2026-11-27:
+Changes from 2026-11-27 to 2026-11-29:
 --------------------------------------
-**level 2 + :** aiwebinfra.app, lambforge.app, xport.free, xport.host, tnas.online, xport.sh, agental.site, eureka.zone
+**level 2 + :** freshasite.com, deed.page, runable.site, deepdynamic.space, runable.tech
 
