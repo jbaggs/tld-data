@@ -16,7 +16,13 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-11-27 to 2026-11-29:
+Changes from 2026-11-29 to 2026-12-02:
 --------------------------------------
-**level 2 + :** freshasite.com, deed.page, runable.site, deepdynamic.space, runable.tech
+**level 2 + :** abasthan.app, brainerce.app, myxclade.com, pdaspace.cz, threadedstack.dev, flypod.page, ferrite.run, artifen.site, zite.so
+
+**level 3 + :** \*.loop32.app, api.myxclade.com
+
+**level 4 + :** apps.aos.quanticxusercontent.com
+
+**level 5 + :** apps.aos.qa.quanticxusercontent.com
 
