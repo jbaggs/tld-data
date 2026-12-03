@@ -16,13 +16,11 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-11-29 to 2026-12-02:
+Changes from 2026-12-02 to 2026-12-03:
 --------------------------------------
-**level 2 + :** abasthan.app, brainerce.app, myxclade.com, pdaspace.cz, threadedstack.dev, flypod.page, ferrite.run, artifen.site, zite.so
+**level 2 - :** strw.app
 
-**level 3 + :** \*.loop32.app, api.myxclade.com
+**level 2 + :** hidns.cc, visordeploy.com, draftbit.dev, lifedb.host, zzo.kr, dyn.ninja, draftbit.page, 1sol.pk, applippli.site, elf.site
 
-**level 4 + :** apps.aos.quanticxusercontent.com
-
-**level 5 + :** apps.aos.qa.quanticxusercontent.com
+**level 3 + :** \*.strw.app, \*.xver.run
 
