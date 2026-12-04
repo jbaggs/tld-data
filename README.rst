@@ -16,11 +16,11 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-12-02 to 2026-12-03:
+Changes from 2026-12-03 to 2026-12-04:
 --------------------------------------
-**level 2 - :** strw.app
+**level 2 - :** hercules-app.com
 
-**level 2 + :** hidns.cc, visordeploy.com, draftbit.dev, lifedb.host, zzo.kr, dyn.ninja, draftbit.page, 1sol.pk, applippli.site, elf.site
+**level 2 + :** mysoftr.app
 
-**level 3 + :** \*.strw.app, \*.xver.run
+**level 3 + :** \*.hercules.cloud
 
