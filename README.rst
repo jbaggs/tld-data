@@ -16,11 +16,7 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-12-03 to 2026-12-04:
+Changes from 2026-12-04 to 2026-12-05:
 --------------------------------------
-**level 2 - :** hercules-app.com
-
-**level 2 + :** mysoftr.app
-
-**level 3 + :** \*.hercules.cloud
+**level 2 + :** frmr.app, bigscoots-staging.com, framersandbox.com, html2site.com, kgdrop.com, digicompute.dev, c-om.kr, c-om.us
 
