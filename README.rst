@@ -16,7 +16,9 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-12-04 to 2026-12-05:
+Changes from 2026-12-05 to 2026-12-06:
 --------------------------------------
-**level 2 + :** frmr.app, bigscoots-staging.com, framersandbox.com, html2site.com, kgdrop.com, digicompute.dev, c-om.kr, c-om.us
+**level 2 + :** foundable.app, cans.page, nanou.page, suddn.page, skyscribe.site
+
+**level 3 + :** \*.litng.ai, editor-canvas.weweb.app, editor-canvas-dev.weweb.app, production.weweb.app, staging.weweb.app, preview.vekrunapp.com
 
