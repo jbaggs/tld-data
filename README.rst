@@ -16,7 +16,7 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-12-06 to 2026-12-07:
+Changes from 2026-12-07 to 2026-12-08:
 --------------------------------------
-**level 2 + :** bot.cd, l.cd, bbroot.com
+**level 2 + :** zz.ac, agent37.app, codigate.app, getadri.app, onamp.dev, shipo.dev, var.re, wwxx.uk, int.yt
 
