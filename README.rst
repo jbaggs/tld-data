@@ -16,7 +16,9 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-12-07 to 2026-12-08:
+Changes from 2026-12-08 to 2026-12-09:
 --------------------------------------
-**level 2 + :** zz.ac, agent37.app, codigate.app, getadri.app, onamp.dev, shipo.dev, var.re, wwxx.uk, int.yt
+**level 2 + :** frmr.build, lancert.dev, ctfd.io, frmr.link, frmr.run
+
+**level 3 + :** apps.mistral.run, cloud.mistral.run
 
