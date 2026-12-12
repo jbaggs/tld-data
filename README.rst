@@ -16,9 +16,9 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-12-08 to 2026-12-09:
+Changes from 2026-12-09 to 2026-12-12:
 --------------------------------------
-**level 2 + :** frmr.build, lancert.dev, ctfd.io, frmr.link, frmr.run
+**level 2 + :** neolo.app, thefusebase.app, vesence.app, smithbox.dev, wolkie.dev, lumi.ing, here-apps.io, usercontent.me, mydoo.page, unrent.page
 
-**level 3 + :** apps.mistral.run, cloud.mistral.run
+**level 3 + :** eu.vesence.app, us.vesence.app, ap-southeast-2.convex.cloud, ca-central-1.convex.cloud, frame.awenusercontent.com, apac.smithbox.dev, aws.smithbox.dev, azure.smithbox.dev, eu.smithbox.dev, on.spaceapp.dev, is.here.io, hosting.agentlab.run, \*.sbox.sh, ap-southeast-2.convex.site, ca-central-1.convex.site
 
