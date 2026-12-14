@@ -16,7 +16,7 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-12-12 to 2026-12-13:
+Changes from 2026-12-13 to 2026-12-14:
 --------------------------------------
-**level 2 + :** ee.cd
+**level 2 - :** ntdll.top
 
