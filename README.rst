@@ -16,11 +16,7 @@ Download directly with the applicable command for your OS.
 
 ``fetch https://raw.githubusercontent.com/jbaggs/tld-data/master/tld-data.zeek``
 
-Changes from 2026-12-14 to 2026-12-16:
+Changes from 2026-12-16 to 2026-12-17:
 --------------------------------------
-**level 2 - :** 1kapp.com, appchizi.com, applinzi.com, sinaapp.com, vipsinaapp.com, mircloud.ru, nett.to
-
-**level 2 + :** onakuru.app, statikcms.app, withamp.app, codara.cloud, meetsurge.page, layerbase.tech, kk5.uk
-
-**level 3 + :** bkk1.xverstorage.com, tun.unrent.page, app.layerbase.tech
+**level 2 - :** wafflecell.com
 
